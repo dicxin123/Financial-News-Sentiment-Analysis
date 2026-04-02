@@ -26,3 +26,4 @@ This tells you the news is overwhelmingly negative, which typically signals oil 
 
 The Key Technology — FinBERT
 The heart of the program is FinBERT, which is what separates it from a basic sentiment tool. A general sentiment model trained on Twitter or movie reviews would read "oil prices explode higher" as negative (because "explode" sounds bad). FinBERT understands financial language and correctly reads it as positive for oil investors. This domain-specific understanding makes the sentiment results far more reliable for financial use cases.
+<img width="1122" height="422" alt="sentimentanalysis" src="https://github.com/user-attachments/assets/10132d86-6d8c-4dc4-955f-31b7835d4617" />
